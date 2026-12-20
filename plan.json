@@ -1,0 +1,331 @@
+{
+  "Monday": {
+    "name": "Push A",
+    "core": "Ab roller",
+    "exercises": [
+      [
+        "Decline push-ups",
+        "4 \u00d7 10\u201315",
+        "Feet on chair/bed. 3 s down. Stop 1\u20132 reps short of failure.",
+        4,
+        10,
+        15
+      ],
+      [
+        "Arnold press (5 kg)",
+        "3 \u00d7 15\u201320",
+        "Slow and controlled.",
+        3,
+        15,
+        20
+      ],
+      [
+        "Lateral raises (5 kg)",
+        "4 \u00d7 15\u201325",
+        "Pause at top.",
+        4,
+        15,
+        25
+      ],
+      [
+        "Diamond push-ups",
+        "3 \u00d7 near failure",
+        "Knees down if form breaks.",
+        3,
+        0,
+        0
+      ],
+      [
+        "Ab roller (kneeling, short range)",
+        "3 \u00d7 6\u20138",
+        "Slow out and back. Ribs down, glutes tight; stop if lower back sags.",
+        3,
+        6,
+        8
+      ]
+    ]
+  },
+  "Tuesday": {
+    "name": "Pull A",
+    "core": "\u2014",
+    "exercises": [
+      [
+        "Negative pull-ups",
+        "4 \u00d7 3",
+        "Jump up; lower over 5 seconds.",
+        4,
+        3,
+        3
+      ],
+      [
+        "Pull-ups / chin-ups (alternate)",
+        "4 \u00d7 1\u20132",
+        "Stop 1 rep short of failure.",
+        4,
+        1,
+        2
+      ],
+      [
+        "Backpack bent-over rows",
+        "4 \u00d7 12\u201320",
+        "Heavy bag; 2 s squeeze at top.",
+        4,
+        12,
+        20
+      ],
+      [
+        "One-arm dumbbell rows",
+        "3 \u00d7 15\u201325 each",
+        "3 s down.",
+        3,
+        15,
+        25
+      ],
+      [
+        "Reverse flys",
+        "3 \u00d7 12\u201320",
+        "Controlled movement.",
+        3,
+        12,
+        20
+      ],
+      [
+        "Dumbbell shrugs",
+        "3 \u00d7 20\u201325",
+        "Pause at the top.",
+        3,
+        20,
+        25
+      ],
+      [
+        "Dumbbell curls",
+        "3 \u00d7 12\u201320",
+        "Near failure.",
+        3,
+        12,
+        20
+      ],
+      [
+        "Hammer curls",
+        "2 \u00d7 12\u201320",
+        "Near failure.",
+        2,
+        12,
+        20
+      ],
+      [
+        "Dead hang",
+        "2 \u00d7 max",
+        "Aim for 30\u201340 seconds.",
+        2,
+        0,
+        0
+      ]
+    ]
+  },
+  "Wednesday": {
+    "name": "Legs A",
+    "core": "Hanging knee raises + plank",
+    "exercises": [
+      [
+        "Bulgarian split squats (backpack)",
+        "4 \u00d7 10\u201315 each",
+        "Rear foot on chair. 3 s down.",
+        4,
+        10,
+        15
+      ],
+      [
+        "Single-leg Romanian deadlift (backpack)",
+        "3 \u00d7 10\u201315 each",
+        "Flat back; feel hamstring stretch.",
+        3,
+        10,
+        15
+      ],
+      [
+        "Single-leg calf raises",
+        "4 \u00d7 15\u201320 each",
+        "Full stretch at the bottom.",
+        4,
+        15,
+        20
+      ],
+      [
+        "Hanging knee raises",
+        "3 \u00d7 8\u201312",
+        "No swinging. Lying leg raises if grip is tired.",
+        3,
+        8,
+        12
+      ],
+      [
+        "Plank",
+        "3 \u00d7 40\u201360 s",
+        "Squeeze glutes; ribs down.",
+        3,
+        40,
+        60
+      ]
+    ]
+  },
+  "Thursday": {
+    "name": "Push B",
+    "core": "Ab roller",
+    "exercises": [
+      [
+        "Pike push-ups",
+        "4 \u00d7 8\u201312",
+        "Hips high; head toward floor.",
+        4,
+        8,
+        12
+      ],
+      [
+        "Slow push-ups",
+        "4 \u00d7 10\u201315",
+        "3 s down. Add backpack once easy.",
+        4,
+        10,
+        15
+      ],
+      [
+        "Floor flys (5 kg)",
+        "3 \u00d7 15\u201320",
+        "Controlled movement.",
+        3,
+        15,
+        20
+      ],
+      [
+        "Lateral raises (5 kg)",
+        "3 \u00d7 15\u201325",
+        "Pause at top.",
+        3,
+        15,
+        25
+      ],
+      [
+        "Overhead triceps extension (5 kg)",
+        "3 \u00d7 12\u201320",
+        "Controlled movement.",
+        3,
+        12,
+        20
+      ],
+      [
+        "Ab roller (kneeling, short range)",
+        "3 \u00d7 6\u20138",
+        "Ribs down, glutes tight; stop if lower back sags.",
+        3,
+        6,
+        8
+      ]
+    ]
+  },
+  "Friday": {
+    "name": "Pull B",
+    "core": "\u2014",
+    "exercises": [
+      [
+        "Chin-ups (or 3\u20135 s negatives)",
+        "4 \u00d7 1\u20132 (or 4 \u00d7 3)",
+        "Stop 1 rep short of failure.",
+        4,
+        1,
+        2
+      ],
+      [
+        "One-arm backpack row",
+        "3 \u00d7 12\u201320 each",
+        "Heavy bag; 2 s squeeze at top.",
+        3,
+        12,
+        20
+      ],
+      [
+        "Floor Y-raises",
+        "3 \u00d7 12\u201315",
+        "Bodyweight, slow.",
+        3,
+        12,
+        15
+      ],
+      [
+        "Dumbbell shrugs",
+        "3 \u00d7 20\u201325",
+        "Pause at the top.",
+        3,
+        20,
+        25
+      ],
+      [
+        "Hammer curls",
+        "3 \u00d7 15\u201320",
+        "No swinging.",
+        3,
+        15,
+        20
+      ],
+      [
+        "Dead hang",
+        "2 \u00d7 max",
+        "Aim for 30\u201340 seconds.",
+        2,
+        0,
+        0
+      ]
+    ]
+  },
+  "Saturday": {
+    "name": "Legs B",
+    "core": "Ab roller",
+    "exercises": [
+      [
+        "Backpack squats",
+        "4 \u00d7 15\u201325",
+        "3 s down.",
+        4,
+        15,
+        25
+      ],
+      [
+        "Reverse lunges (backpack)",
+        "3 \u00d7 12\u201315 each",
+        "Controlled movement.",
+        3,
+        12,
+        15
+      ],
+      [
+        "Single-leg glute bridge",
+        "3 \u00d7 12\u201320 each",
+        "Pause at top.",
+        3,
+        12,
+        20
+      ],
+      [
+        "Calf raises",
+        "3 \u00d7 15\u201320",
+        "Full range of motion.",
+        3,
+        15,
+        20
+      ],
+      [
+        "Ab roller (kneeling, short range)",
+        "3 \u00d7 6\u20138",
+        "Ribs down, glutes tight; stop if lower back sags.",
+        3,
+        6,
+        8
+      ]
+    ]
+  },
+  "Sunday": {
+    "name": "Rest",
+    "core": "Recovery",
+    "exercises": []
+  }
+}

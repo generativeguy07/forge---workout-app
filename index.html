@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0d10">
+<meta name="description" content="Private, offline-first workout tracker.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>FORGE — Training Log</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Forge home"><span class="brand-mark">F</span><span>FORGE</span></a>
+    <div class="top-meta"><span class="live-dot"></span><span>LOCAL MODE</span></div>
+  </header>
+
+  <main>
+    <section id="view-home" class="view active">
+      <div class="eyebrow" id="today-label">YOUR TRAINING</div>
+      <div class="hero-row">
+        <div><h1 id="greeting">Build consistency.</h1><p class="muted" id="date-line">Your training, one day at a time.</p></div>
+        <div class="streak-ring"><strong id="streak">0</strong><span>DAY<br>STREAK</span></div>
+      </div>
+
+      <div class="week-strip" id="week-strip"></div>
+
+      <section class="panel today-panel">
+        <div class="section-head"><div><div class="eyebrow">TODAY'S SESSION</div><h2 id="today-session">Loading plan</h2></div><span class="tag" id="session-tag">—</span></div>
+        <p class="muted session-sub" id="session-sub">Your scheduled workout appears here.</p>
+        <div id="today-exercises" class="exercise-list"></div>
+        <button id="start-workout" class="primary-btn">Start workout <span>↗</span></button>
+        <div id="rest-message" class="rest-message hidden">Recovery day. Walk, stretch, and recover.</div>
+      </section>
+
+      <div class="stat-grid">
+        <div class="stat-card"><span class="eyebrow">THIS WEEK</span><strong id="week-count">0 / 6</strong><small>sessions completed</small></div>
+        <div class="stat-card"><span class="eyebrow">TOTAL</span><strong id="total-workouts">0</strong><small>workouts logged</small></div>
+        <div class="stat-card"><span class="eyebrow">VOLUME</span><strong id="total-sets">0</strong><small>sets recorded</small></div>
+      </div>
+      <div class="section-head progress-head"><div><div class="eyebrow">YOUR PROGRESS</div><h2>Showing up matters.</h2></div><button class="text-btn" data-nav="history">View history →</button></div>
+      <div class="panel mini-chart"><div class="chart-title"><span>Last 7 days</span><span class="muted" id="chart-caption">Workout activity</span></div><div class="bars" id="activity-bars"></div></div>
+      <p class="privacy-note"><span>▣</span> Your training data stays on this device.</p>
+    </section>
+
+    <section id="view-workout" class="view">
+      <div class="backline"><button class="back-btn" data-nav="home">← Home</button><span class="eyebrow">SESSION LOG</span></div>
+      <div class="workout-heading"><div class="eyebrow" id="workout-day">TODAY</div><h1 id="workout-title">Push A</h1><p class="muted" id="workout-description">Log each set as you go.</p></div>
+      <div class="workout-tools"><span class="tag" id="exercise-count">0 EXERCISES</span><span class="muted" id="progress-label">0 completed</span></div>
+      <div class="progress-track"><div id="session-progress"></div></div>
+      <div id="workout-exercises" class="exercise-list full-list"></div>
+      <div class="finish-wrap"><button id="finish-workout" class="primary-btn">Complete session <span>✓</span></button><p class="muted tiny">You can save a partial session too. Unlogged sets remain blank.</p></div>
+    </section>
+
+    <section id="view-history" class="view">
+      <div class="eyebrow">YOUR RECORD</div><h1>Training history</h1><p class="muted">A record of the work you put in.</p>
+      <div class="history-summary" id="history-summary"></div>
+      <div class="history-list" id="history-list"></div>
+    </section>
+
+    <section id="view-plan" class="view">
+      <div class="eyebrow">DECEMBER 2026</div><h1>Your training plan</h1><p class="muted">The six-day strength split from your plan.</p>
+      <div class="panel plan-rules">
+        <div class="eyebrow">DAILY RULES</div>
+        <ul>
+          <li>Stop each set 1–2 reps short of failure.</li>
+          <li>Rest 90 seconds between sets; 2 minutes after pull-ups.</li>
+          <li>When all sets reach the top of the rep range, add load or use a harder variation.</li>
+          <li>Sunday is recovery: walking and stretching only.</li>
+        </ul>
+      </div>
+      <div id="plan-days" class="plan-days"></div>
+      <div class="panel plan-rules"><div class="eyebrow">EQUIPMENT</div><p>5 kg dumbbells · Loaded backpack · Pull-up bar · Ab roller</p></div>
+    </section>
+
+    <section id="view-settings" class="view">
+      <div class="eyebrow">DEVICE & DATA</div><h1>Settings</h1><p class="muted">Private by design. No account or cloud sync.</p>
+      <div class="panel setting-row"><div><strong>Local database</strong><p class="muted">Workout logs are stored in this browser on this device using IndexedDB.</p></div><span class="status-pill">ACTIVE</span></div>
+      <div class="panel setting-row"><div><strong>Install app</strong><p class="muted">Add FORGE to your home screen for an app-like experience.</p></div><button id="install-btn" class="secondary-btn">Install</button></div>
+      <div class="panel setting-row"><div><strong>Export your data</strong><p class="muted">Download a JSON backup of your workout history.</p></div><button id="export-btn" class="secondary-btn">Export</button></div>
+      <div class="panel setting-row"><div><strong>Import backup</strong><p class="muted">Restore a previously exported JSON backup.</p></div><label class="secondary-btn file-label">Import<input type="file" id="import-file" accept="application/json"></label></div>
+      <div class="panel danger-row"><div><strong>Delete all workout data</strong><p class="muted">This permanently clears local workout history.</p></div><button id="clear-btn" class="danger-btn">Clear data</button></div>
+      <p class="privacy-note">FORGE · Offline-first personal training tracker · v1.0</p>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <button class="tab active" data-nav="home"><span>⌂</span><small>Today</small></button>
+    <button class="tab" data-nav="plan"><span>▤</span><small>Plan</small></button>
+    <button class="tab" data-nav="history"><span>◷</span><small>History</small></button>
+    <button class="tab" data-nav="settings"><span>⚙</span><small>Settings</small></button>
+  </nav>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
